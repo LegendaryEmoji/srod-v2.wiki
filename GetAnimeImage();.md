@@ -4,7 +4,7 @@ Available:
 [Click Me](https://hatebin.com/qmyksgdtcn)
 
 Response:
-Description, Timestamp
+Image, Timestamp
 
 Embed Color Optional: Yes
 
