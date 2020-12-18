@@ -1,12 +1,13 @@
-**DiscordSpoiler(String, EmbedColor):** Return Your String As Discord Spoiler
+**DiscordSpoiler(): Make Your Given String Into Discord Spoiler**
 
-Response:
-Description, Timestamp
+- Main:  
+_Text_
+- Options:  
+_Message (String)_, _Color_
 
-Embed Color Optional: Yes
+### Example
 
-Usage:
 ```js
-  let DiscordSpoiler = await Random.DiscordSpoiler("Discord", "BLUE");
-  message.channel.send(DiscordSpoiler);
+const Data = await Random.DiscordSpoiler({ Message: "Message Here", Color: "Color Here" });
+return message.channel.send(Data);
 ```
