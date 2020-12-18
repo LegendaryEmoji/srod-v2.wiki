@@ -1,12 +1,13 @@
-**ChangeMyMind(String, EmbedColor):** Return A Fake Generated Change My Mind Image
+**ChangeMyMind(): Return A Fake Change My Mind**
 
-Response:
-Image, Timestamp
+- Main:  
+_Image_
+- Options:  
+_Message (String)_, _Color_
 
-Embed Color Optional: Yes
+### Example
 
-Usage:
 ```js
-  let ChangeMyMind = await Random.ChangeMyMind("Emoji", "BLUE");
-  message.channel.send(ChangeMyMind);
+const Data = await Random.ChangeMyMind({ Message: "Message Here", Color: "Color Here" });
+return message.channel.send(Data);
 ```
