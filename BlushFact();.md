@@ -1,12 +1,13 @@
-**BlushFact(String, EmbedColor):** Return A Fake Generated Blush Girl Fact Image
+**BlushFact(): Return A Fake Blush Fact**
 
-Response:
-Image, Timestamp
+- Main:  
+_Image_
+- Options:  
+_Text (String)_, _Color_
 
-Embed Color Optional: Yes
+### Example
 
-Usage:
 ```js
-  let BlushFact = await Random.BlushFact("Legendary Emoji... Is S..o ...Epi ..c", "BLUE");
-  message.channel.send(BlushFact);
+const Data = await Random.Awooify({ Message: "Message Here", Color: "Color Here" });
+return message.channel.send(Data);
 ```
