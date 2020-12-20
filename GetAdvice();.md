@@ -1,12 +1,13 @@
-**GetAdvice(EmbedColor):** Return A Random Advice
+**GetAdvice(): Return A Random Advice**
 
-Response:
-Description, Timestamp
+- Main:  
+_Text_
+- Options:  
+_Color_
 
-Embed Color Optional: Yes
+### Example
 
-Usage:
 ```js
-  let Advice = await Random.GetAdvice("BLUE");
-  message.channel.send(Advice);
+const Data = await Random.GetAdvice({ Color: "Color Here" });
+return message.channel.send(Data);
 ```
