@@ -1,15 +1,13 @@
-**GetAnimalImage(Thing, EmbedColor):** Return Your Given Animal Thing
+**GetAnimalImage(): Return A Random Animal Image (If Not Selected)**
 
-Available:
-[Click Me](https://hatebin.com/yadparbuak)
+- Main:  
+_Image_
+- Options:  
+_Animal (String, [Available](https://hatebin.com/rydnptlyvn))_, _Color_
 
-Response:
-Image, Timestamp
+### Example
 
-Embed Color Optional: Yes
-
-Usage:
 ```js
-  let GetAnimalImage = await Random.GetAnimalImage("Cat", "BLUE");
-  message.channel.send(GetAnimalImage);
+const Data = await Random.GetAnimalImage({ Animal: "Animal Name Here", Color: "Color Here" });
+return message.channel.send(Data);
 ```
