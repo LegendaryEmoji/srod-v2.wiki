@@ -1,12 +1,13 @@
-**GetWhy(EmbedColor):** Return A Random Why Line
+**GetWhy(): Return A Random Why**
 
-Response:
-Description, Timestamp
+- Main:  
+_Text_
+- Options:  
+_Color_
 
-Embed Color Optional: Yes
+### Example
 
-Usage:
 ```js
-  let Why = await Random.GetWhy("BLUE");
-  message.channel.send(Why);
+const Data = await Random.GetWhy({ Color: "Color Here" });
+return message.channel.send(Data);
 ```
