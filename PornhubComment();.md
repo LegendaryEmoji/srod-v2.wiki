@@ -1,12 +1,13 @@
-**PornhubComment(OwnerName, OwnerImage, Comment, EmbedColor):** Return A Fake Generated Pornhub Comment Image
+**PornhubComment(): Return A Fake Pornhub Comment With Some Likes & Dark Theme**
 
-Response:
-Image, Timestamp
+- Main:  
+_Image_
+- Options:  
+_Name_ (String), _Image (png)_, _Comment (String)_, _Color_
 
-Embed Color Optional: Yes
+### Example
 
-Usage:
 ```js
-  let PornhubComment = await Random.PornhubComment("Legendary Emoji", "https://cdn.discordapp.com/avatars/576893842058641412/f5abf8b3b9c9524ff5d13388ba8fbd99.png?size=128", "Damn, Hot!", "BLUE");
-  message.channel.send(PornhubComment);
+const Data = await Random.PornhubComment({ Name: "Name Here", Image: "Image Link Here", Comment: "Comment Here", Color: "Color Here" });
+return message.channel.send(Data);
 ```
