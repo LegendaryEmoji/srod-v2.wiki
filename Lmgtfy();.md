@@ -1,13 +1,13 @@
-**Lmgtfy(EmbedColor):** Return Lmgtfy Link Of Your Search
+**Lmgtfy(): Let Me Google It For You**
 
-Response:
-Description, Timestamp
+- Main:  
+_Text_
+- Options:  
+_Search (String)_, _Engine (String, [Available](https://hatebin.com/coqkikhgvs), Optional)_, _Color_
 
-Embed Color Optional: Yes
-Hyperlink: Yes
+### Example
 
-Usage:
 ```js
-  let Lmgtfy = await Random.Lmgtfy("Discord", "BLUE");
-  message.channel.send(Lmgtfy);
+const Data = await Random.Lmgtfy({ Search: "Search Here", Engine: "Default", Color: "Color Here" });
+return message.channel.send(Data);
 ```
