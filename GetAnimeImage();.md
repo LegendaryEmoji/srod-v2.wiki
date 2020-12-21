@@ -1,4 +1,4 @@
-**GetAnimeImage(): Return A Awooify Image**
+**GetAnimeImage(): Return A Random Anime Related Image (If No Option Provided)**
 
 - Main:  
 _Image_
@@ -8,6 +8,6 @@ _Anime (String, [Available](https://hatebin.com/wizciwbpgf))_, _Color_
 ### Example
 
 ```js
-const Data = await Random.Awooify({ Anime: "Anime Here", Color: "Color Here" });
+const Data = await Random.GetAnimeImage({ Anime: "Anime Here", Color: "Color Here" });
 return message.channel.send(Data);
 ```
