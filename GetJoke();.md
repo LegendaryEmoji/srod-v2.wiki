@@ -1,12 +1,13 @@
-**GetJoke(EmbedColor):** Return A Random Joke
+**GetJoke(): Return A Random Joke**
 
-Response:
-Description, Timestamp
+- Main:  
+_Text_
+- Options:  
+_Color_
 
-Embed Color Optional: Yes
+### Example
 
-Usage:
 ```js
-  let Joke = await Random.GetJoke("BLUE");
-  message.channel.send(Joke);
+const Data = await Random.GetJoke({ Color: "Color Here" });
+return message.channel.send(Data);
 ```
