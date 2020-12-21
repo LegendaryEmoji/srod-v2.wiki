@@ -1,12 +1,13 @@
-**GetFact(EmbedColor):** Return A Random Fact
+**GetFact(): Return A Random Fact**
 
-Response:
-Description, Timestamp
+- Main:  
+_Text_
+- Options:  
+_Color_
 
-Embed Color Optional: Yes
+### Example
 
-Usage:
 ```js
-  let Fact = await Random.GetFact("BLUE");
-  message.channel.send(Fact);
+const Data = await Random.GetFact({ Color: "Color Here" });
+return message.channel.send(Data);
 ```
