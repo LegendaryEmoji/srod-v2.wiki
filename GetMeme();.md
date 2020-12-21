@@ -1,12 +1,13 @@
-**GetMeme(EmbedColor):** Return A Random Meme
+**GetMeme(): Return A Random Meme**
 
-Response:
-Link, Title, Image, Timestamp
+- Main:  
+_Image_
+- Options:  
+_Color, [Subreddits Available](https://hatebin.com/kvmfoqfrsf)_
 
-Embed Color Optional: Yes
+### Example
 
-Usage:
 ```js
-  let Meme = await Random.GetMeme("BLUE");
-  message.channel.send(Meme);
+const Data = await Random.GetMeme({ Color: "Color Here" });
+return message.channel.send(Data);
 ```
