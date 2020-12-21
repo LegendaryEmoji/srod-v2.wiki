@@ -1,15 +1,13 @@
-**GetAnimeImage(Thing, EmbedColor):** Return Your Given Anime Thing
+**GetAnimeImage(): Return A Awooify Image**
 
-Available:
-[Click Me](https://hatebin.com/qmyksgdtcn)
+- Main:  
+_Image_
+- Options:  
+_Anime (String, [Available](https://hatebin.com/wizciwbpgf))_, _Color_
 
-Response:
-Image, Timestamp
+### Example
 
-Embed Color Optional: Yes
-
-Usage:
 ```js
-  let GetAnimeImage = await Random.GetAnimeImage("Kiss", "BLUE");
-  message.channel.send(GetAnimeImage);
+const Data = await Random.Awooify({ Anime: "Anime Here", Color: "Color Here" });
+return message.channel.send(Data);
 ```
