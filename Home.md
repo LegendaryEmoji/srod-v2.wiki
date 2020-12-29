@@ -7,3 +7,11 @@ Welcome to the srod-v2 wiki!
 - You Will See All Functions Name In Right Side, Click On It For That Function Information
 - Join Support Server For Help
 - Have A Nice Day/Night :D
+
+### Get Only Result
+Example Name: [MCUserID();](https://github.com/LegendaryEmoji/srod-v2/wiki/MCUserID();)  
+Note: You Can Use This For All Functions
+```js
+const Data = await Random.MCUserID({ UserName: "Skeppy", Color: "BLUE", ResultOnly: true });
+return message.channel.send(Data);
+```
