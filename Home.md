@@ -13,5 +13,5 @@ Example Name: [MCUserID();](https://github.com/LegendaryEmoji/srod-v2/wiki/MCUse
 Note: You Can Use This For All Functions
 ```js
 const Data = await Random.MCUserID({ UserName: "Skeppy", Color: "BLUE", ResultOnly: true });
-return message.channel.send(Data);
+return console.log(Data);
 ```
