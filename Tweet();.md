@@ -1,13 +1,13 @@
-**Tweet(OwnerName, Tweet, EmbedColor):** Return A Fake Generated Tweet Image
+**Tweet(): Return A Fake Tweet**
 
-Response:
-Image, Timestamp
+- Main:  
+_Image_
+- Options:  
+_Username (String)_, Tweet (String), _Color_
 
-Embed Color Optional: Yes
-Can Set Avatar: No
+### Example
 
-Usage:
 ```js
-  let Tweet = await Random.Tweet("Legendary Emoji", "Hello, I Am Legendary Emoji!", "BLUE");
-  message.channel.send(Tweet);
+const Data = await Random.Tweet({ Username: "Username Here", Tweet: "Tweet Here", Color: "Color Here" });
+return message.channel.send(Data);
 ```
